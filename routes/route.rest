@@ -1,0 +1,43 @@
+GET http://localhost:3000/projects
+
+###
+GET http://localhost:3000/projects/672b7e224e847c3ea7d00836
+
+###
+POST http://localhost:3000/projects
+Content-Type: application/json
+
+{
+    "title": "ReuFolio Project (Web Portfolio)",
+    "skills": ["HTML5", "CSS3", "JavaScript", "ReactJs", "Node.js", "MongoDB", "Express"],
+    "description": "This is my web portfolio",
+    "details": "this website was built using tools that I learned on the fly. A stated before, I do have a computer science degree but that only gave me the basis for programming...",
+    "images": ["img1", "img2", "img3"]
+}
+
+###
+DELETE http://localhost:3000/projects/670ab453a5d908d881bf1088
+
+
+###
+PATCH http://localhost:3000/projects/67072e396cad1e745dbfb271
+Content-Type: application/json
+
+{
+    "title": "Reufolio Web Portfoli",
+    "images": ["img4"],
+    "skills": ["CSS"]
+}
+
+###
+GET http://localhost:3000/login/users
+
+###
+POST http://localhost:3000/login/login
+Content-Type: application/json
+
+{
+    "username": "Antonio313",
+    "password": "Sciencehead313"
+    
+}
