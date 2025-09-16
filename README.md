@@ -68,18 +68,7 @@ Create a `.env` file with at least the following keys:
 - `HTTPS_PORT` - port for HTTPS development server (defaults to 443 in code; you can set to 3443)
 - `PORT` - port for production HTTP server
 
-Example `.env` (DO NOT commit secrets):
 
-```text
-DATABASE_URL=mongodb+srv://username:password@cluster0.mongodb.net/reufolio?retryWrites=true&w=majority
-JWT_SECRET=your_jwt_secret_here
-AWS_REGION=us-east-1
-AWS_ACCESS_KEY_ID=AKIA...
-AWS_SECRET_ACCESS_KEY=...
-S3_BUCKET_NAME=reufolio-uploads
-NODE_ENV=development
-HTTPS_PORT=3443
-```
 
 ## Available scripts
 
